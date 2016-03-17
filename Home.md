@@ -1,30 +1,31 @@
 ### Rules
 
-7bit_ascii": {"enabled":true},
+7bit_ascii
 
-contains_tab": {"enabled":true},
+contains_tab
 
-functional_writing": {"enabled":true},
+functional_writing
 
-line_length": {"enabled":true,"length":120},
+line_length
+length: 120
 
-max_one_statement": {"enabled":true},
+max_one_statement
 
-parser_error": {"enabled":true},
+parser_error
 
-space_before_colon": {"enabled":true},
+space_before_colon
 
-colon_missing_space": {"enabled":true},
+colon_missing_space
 
-exit_or_check": {"enabled":true},
+exit_or_check
 
-line_only_punc": {"enabled":true},
+line_only_punc
 
-obsolete_statement": {"enabled":true},
+obsolete_statement
 
-start_at_tab": {"enabled":true},
+start_at_tab
 
-whitespace_end": {"enabled":true},
+whitespace_end
 
 exporting
 

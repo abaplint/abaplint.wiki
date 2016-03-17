@@ -1,0 +1,36 @@
+### Checks
+
+7bit_ascii": {"enabled":true},
+
+contains_tab": {"enabled":true},
+
+functional_writing": {"enabled":true},
+
+line_length": {"enabled":true,"length":120},
+
+max_one_statement": {"enabled":true},
+
+parser_error": {"enabled":true},
+
+space_before_colon": {"enabled":true},
+
+colon_missing_space": {"enabled":true},
+
+exit_or_check": {"enabled":true},
+
+line_only_punc": {"enabled":true},
+
+obsolete_statement": {"enabled":true},
+
+start_at_tab": {"enabled":true},
+
+whitespace_end": {"enabled":true},
+
+exporting
+
+empty_statement
+
+sequential_blank
+lines:4
+
+definitions_top

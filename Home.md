@@ -1,37 +1,37 @@
 ### Rules
 
-7bit_ascii
+#### 7bit_ascii
 
-contains_tab
+#### contains_tab
 
-functional_writing
+#### functional_writing
 
-line_length
+#### line_length
 length: 120
 
-max_one_statement
+#### max_one_statement
 
-parser_error
+#### parser_error
 
-space_before_colon
+#### space_before_colon
 
-colon_missing_space
+#### colon_missing_space
 
-exit_or_check
+#### exit_or_check
 
-line_only_punc
+#### line_only_punc
 
-obsolete_statement
+#### obsolete_statement
 
-start_at_tab
+#### start_at_tab
 
-whitespace_end
+#### whitespace_end
 
-exporting
+#### exporting
 
-empty_statement
+#### empty_statement
 
-sequential_blank
+#### sequential_blank
 lines:4
 
-definitions_top
+#### definitions_top

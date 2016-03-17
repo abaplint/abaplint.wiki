@@ -1,4 +1,4 @@
-### Checks
+### Rules
 
 7bit_ascii": {"enabled":true},
 

@@ -1,15 +1,21 @@
 ### Rules
 
 #### 7bit_ascii
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_05
 
 #### contains_tab
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_09
 
 #### functional_writing
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_07
 
 #### line_length
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_04
+
 length: 120
 
 #### max_one_statement
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_11
 
 #### parser_error
 
@@ -18,10 +24,13 @@ length: 120
 #### colon_missing_space
 
 #### exit_or_check
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_02
 
 #### line_only_punc
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_16
 
 #### obsolete_statement
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_08
 
 #### start_at_tab
 
@@ -32,6 +41,9 @@ length: 120
 #### empty_statement
 
 #### sequential_blank
-lines:4
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_13
+
+lines: 4
 
 #### definitions_top
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_17

@@ -36,12 +36,16 @@ Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_16
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_08
 
 #### start_at_tab
+Start statement at tab position(tab = 2 spaces)
 
 #### whitespace_end
+Whitespace at end of line
 
 #### exporting
+Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_30
 
 #### empty_statement
+Empty statement, i.e. no keywords or operators.
 
 #### sequential_blank
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_13

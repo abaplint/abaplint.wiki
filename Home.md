@@ -12,6 +12,7 @@ Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_07
 #### line_length
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_04
 
+##### Configuration
 length: 120
 
 #### max_one_statement
@@ -50,6 +51,7 @@ Empty statement, i.e. no keywords or operators.
 #### sequential_blank
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_13
 
+##### Configuration
 lines: 4
 
 #### definitions_top

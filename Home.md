@@ -18,10 +18,13 @@ length: 120
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_11
 
 #### parser_error
+Error while parsing ABAP statement. Bad ABAP or error in abaplint.
 
 #### space_before_colon
+Space before colon
 
 #### colon_missing_space
+Missing space after colon
 
 #### exit_or_check
 Similar to https://github.com/larshp/abapOpenChecks/wiki/ZCL_AOC_CHECK_02
